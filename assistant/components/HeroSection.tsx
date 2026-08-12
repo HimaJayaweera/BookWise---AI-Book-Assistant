@@ -13,7 +13,7 @@ const HeroSection = () => {
               Your Library
             </h1>
             <p className="library-hero-description">
-              Convert your books into interactive AI conversations.{" "}
+              Convert your books into interactive AI conversations.
               <br className="hidden md:block" />
               Listen, learn and discuss your favorite reads.
             </p>
@@ -56,8 +56,38 @@ const HeroSection = () => {
                   1
                 </div>
                 <div className="flex flex-col">
-                    <h3 className="library-step-title text-lg font-bold">Upload PDF</h3>
-                    <p className="library-step-description text-gray-500">Add your book files</p>
+                  <h3 className="library-step-title text-lg font-bold">
+                    Upload PDF
+                  </h3>
+                  <p className="library-step-description text-gray-500">
+                    Add your book files
+                  </p>
+                </div>
+              </li>
+              <li className="library-step-item">
+                <div className="w-10 h-10 min-w-10 min-h-10 rounded-full border border-gray-300 flex items-center justify-center font-medium text-lg">
+                  2
+                </div>
+                <div className="flex flex-col">
+                  <h3 className="library-step-title text-lg font-bold">
+                    AI Processing
+                  </h3>
+                  <p className="library-step-description text-gray-500">
+                    We analyse the content
+                  </p>
+                </div>
+              </li>
+              <li className="library-step-item">
+                <div className="w-10 h-10 min-w-10 min-h-10 rounded-full border border-gray-300 flex items-center justify-center font-medium text-lg">
+                  3
+                </div>
+                <div className="flex flex-col">
+                  <h3 className="library-step-title text-lg font-bold">
+                    Voice Chat
+                  </h3>
+                  <p className="library-step-description text-gray-500">
+                    Discuss with AI
+                  </p>
                 </div>
               </li>
             </ul>
